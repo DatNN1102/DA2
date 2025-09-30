@@ -9,7 +9,7 @@ const Logo = () => {
 				href={ROUTER.HOME}
 				className="logo-link"
 			>
-				SONTRUONG
+				DATNGUYEN
 			</Link>
 		</div>
 	);
